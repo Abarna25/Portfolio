@@ -16,22 +16,17 @@ const skillCategories = [
   {
     title: "Programming Languages",
     icon: <Terminal className="w-5 h-5 text-primary" />,
-    skills: ["Python", "Java", "C", "C++", "JavaScript", "TypeScript"],
-  },
-  {
-    title: "AI Technologies",
-    icon: <BrainCircuit className="w-5 h-5 text-accent" />,
-    skills: ["Gemini API", "OpenAI API", "OpenCV", "TensorFlow", "YOLO", "Prompt Engineering"],
+    skills: ["Python", "Java", "C", "C++", "JavaScript"],
   },
   {
     title: "Frontend",
     icon: <Layout className="w-5 h-5 text-secondary" />,
-    skills: ["React.js", "Next.js", "HTML", "CSS", "Tailwind CSS", "Bootstrap"],
+    skills: ["React.js", "HTML", "CSS", "Tailwind CSS", "Bootstrap", "TypeScript"],
   },
   {
     title: "Backend",
     icon: <Server className="w-5 h-5 text-blue-400" />,
-    skills: ["Node.js", "Express.js", "FastAPI"],
+    skills: ["Node", "Express", "FastAPI"],
   },
   {
     title: "Database",
@@ -47,6 +42,11 @@ const skillCategories = [
     title: "Developer Tools",
     icon: <Wrench className="w-5 h-5 text-orange-400" />,
     skills: ["Git", "GitHub", "VS Code", "Postman"],
+  },
+  {
+    title: "AI Technologies",
+    icon: <BrainCircuit className="w-5 h-5 text-accent" />,
+    skills: ["Gemini API", "OpenAI API", "OpenCV", "Prompt Engineering"],
   }
 ];
 

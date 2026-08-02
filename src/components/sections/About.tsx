@@ -29,23 +29,23 @@ export function About() {
             {/* Bio Column */}
             <motion.div style={{ y }} className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
-                I am an aspiring Software Engineer with expertise in Full-Stack Development, Artificial Intelligence, and cloud-based application development.
+                I am an Aspiring Software Engineer with hands-on experience in building AI-powered full-stack applications using React, Next.js, Node.js, FastAPI, and Python.
               </p>
               <p>
-                Currently pursuing my B.Tech in Information Technology at Bannari Amman Institute of Technology, I specialize in developing end-to-end web platforms using React, Node.js, Express, MySQL, and Supabase while integrating Generative AI to create intelligent, user-centric solutions.
+                Currently pursuing my B.Tech in Information Technology at Bannari Amman Institute of Technology (2024 - 2028), I specialize in developing end-to-end web platforms and integrating Generative AI, Machine Learning, and scalable software engineering to solve real-world problems.
               </p>
               <p>
-                I am passionate about system design, scalable architectures, and delivering impactful products through continuous innovation and problem-solving. My goal is to create technology that improves people's lives across healthcare, employability, transportation, and education.
+                Passionate about system design, AI applications, and computer vision, I aim to create impactful tech solutions across employability, transportation, and intelligent automation.
               </p>
               
               <div className="flex items-center gap-4 pt-4">
                 <div className="flex items-center gap-2 px-4 py-2 rounded-full glass border-primary/20 text-sm">
                   <Sparkles className="w-4 h-4 text-primary" />
-                  <span>AI Enthusiast</span>
+                  <span>AI Application Developer</span>
                 </div>
                 <div className="flex items-center gap-2 px-4 py-2 rounded-full glass border-secondary/20 text-sm">
                   <Code2 className="w-4 h-4 text-secondary" />
-                  <span>Full-Stack Builder</span>
+                  <span>Full-Stack Engineer</span>
                 </div>
               </div>
             </motion.div>
@@ -65,25 +65,30 @@ export function About() {
                   <div className="mt-1 p-3 bg-primary/10 rounded-xl shrink-0">
                     <GraduationCap className="w-6 h-6 text-primary" />
                   </div>
-                  <div>
+                  <div className="w-full">
                     <h3 className="text-xl font-bold text-foreground mb-1">
                       Bannari Amman Institute of Technology
                     </h3>
-                    <p className="text-primary font-medium mb-2">B.Tech Information Technology</p>
-                    <p className="text-sm text-muted-foreground mb-4">2024 - 2028 | Sathyamangalam, Erode</p>
+                    <p className="text-primary font-medium mb-1">B.Tech Information Technology</p>
+                    <p className="text-sm text-muted-foreground mb-4">Sathyamangalam, Erode | 2024 - 2028</p>
                     
-                    <div className="grid grid-cols-3 gap-2">
+                    <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">Semester-Wise CGPA</p>
+                    <div className="grid grid-cols-4 gap-2">
                       <div className="text-center p-2 rounded-lg bg-background/50 border border-border/50">
-                        <div className="text-xs text-muted-foreground">Sem 1</div>
+                        <div className="text-xs text-muted-foreground">S1</div>
                         <div className="font-bold text-foreground">9.10</div>
                       </div>
                       <div className="text-center p-2 rounded-lg bg-background/50 border border-border/50">
-                        <div className="text-xs text-muted-foreground">Sem 2</div>
+                        <div className="text-xs text-muted-foreground">S2</div>
                         <div className="font-bold text-foreground">8.17</div>
                       </div>
                       <div className="text-center p-2 rounded-lg bg-background/50 border border-border/50">
-                        <div className="text-xs text-muted-foreground">Sem 3</div>
+                        <div className="text-xs text-muted-foreground">S3</div>
                         <div className="font-bold text-foreground">8.01</div>
+                      </div>
+                      <div className="text-center p-2 rounded-lg bg-background/50 border border-border/50">
+                        <div className="text-xs text-muted-foreground">S4</div>
+                        <div className="font-bold text-foreground">8.43</div>
                       </div>
                     </div>
                   </div>
@@ -97,7 +102,7 @@ export function About() {
                   <div className="mt-1 p-3 bg-secondary/10 rounded-xl shrink-0">
                     <BookOpen className="w-6 h-6 text-secondary" />
                   </div>
-                  <div>
+                  <div className="w-full">
                     <h3 className="text-xl font-bold text-foreground mb-1">
                       Aristo Public School, CBSE
                     </h3>
@@ -105,11 +110,17 @@ export function About() {
                     
                     <div className="space-y-3">
                       <div className="flex justify-between items-center border-b border-border/50 pb-2">
-                        <span className="text-muted-foreground">HSC (12th) - 2023-2024</span>
+                        <div>
+                          <p className="font-medium text-foreground text-sm">HSC (12th) <span className="text-xs text-muted-foreground">(2023 - 2024)</span></p>
+                          <p className="text-xs text-muted-foreground">Marks: 451/500</p>
+                        </div>
                         <span className="font-bold text-foreground">90.2%</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="text-muted-foreground">SSLC (10th) - 2021-2022</span>
+                        <div>
+                          <p className="font-medium text-foreground text-sm">SSLC (10th) <span className="text-xs text-muted-foreground">(2021 - 2022)</span></p>
+                          <p className="text-xs text-muted-foreground">Marks: 466/500</p>
+                        </div>
                         <span className="font-bold text-foreground">93.2%</span>
                       </div>
                     </div>

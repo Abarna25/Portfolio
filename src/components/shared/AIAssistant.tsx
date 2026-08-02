@@ -11,13 +11,13 @@ interface Message {
 }
 
 const predefinedResponses: Record<string, string> = {
-  "who is abarna?": "Abarna Thiyagarajan is an AI Application Developer and Full Stack Software Engineer studying at Bannari Amman Institute of Technology. She specializes in building scalable AI products.",
-  "show ai projects": "Abarna has built several AI projects including:\n1. EmployIQ: AI-Powered Employability Platform\n2. NeuroDrive AI: Intelligent Driver Assistance\n3. MediNexus AI: Smart Hospital Intelligence",
-  "skills": "Abarna's tech stack includes:\n- Languages: Python, Java, JS/TS, C++\n- Frontend: React, Next.js, Tailwind\n- Backend: Node.js, FastAPI\n- AI: Gemini, OpenAI, OpenCV, TensorFlow",
-  "achievements": "Key achievements:\n- Top 15 in Smart India Hackathon 2025\n- HCLTech Campus Ambassador\n- Qualified Hack-AI-Thon Offline Round 2\n- Oracle Cloud & HackerRank Certified",
-  "education": "Abarna is currently pursuing a B.Tech in Information Technology at Bannari Amman Institute of Technology (2024-2028), maintaining an excellent CGPA above 8.0.",
-  "hackathons": "She has participated in major hackathons including Smart India Hackathon (SIH) 2025, Hack-AI-Thon, FedEx SMART Hackathon at IIT Madras, and Hack-To-Hire.",
-  "career interests": "Abarna is passionate about system design, scalable architectures, and delivering impactful AI products in healthcare, employability, transportation, and education.",
+  "who is abarna?": "Abarna Thiyagarajan is an AI Application Developer and Full-Stack Developer studying at Bannari Amman Institute of Technology (2024-2028). She specializes in building AI-powered applications and scalable software.",
+  "show ai projects": "Abarna's project highlights:\n1. EmployIQ: AI-Powered Employability Intelligence Platform\n2. NeuroDrive AI: Intelligent Driver Assistance & Road Safety Platform\n3. FleetIQ AI: Intelligent Fleet Management Platform\n4. Vikshana: AI-Powered Investigation Intelligence Platform",
+  "skills": "Abarna's technical skills include:\n- Languages: Python, Java, C, C++, JavaScript\n- Frontend: React.js, HTML, CSS, Tailwind CSS, Bootstrap, TypeScript\n- Backend: Node, Express, FastAPI\n- Database: MySQL, PostgreSQL, Supabase, Firebase\n- Cloud/Tools: Vercel, Render, Railway, Netlify, Git, GitHub, Postman\n- AI: Gemini API, OpenAI API, OpenCV, Prompt Engineering",
+  "achievements": "Key achievements:\n- Smart India Hackathon (SIH) 2025: Top 15 teams from 500+ submissions\n- HCLTech Campus Ambassador\n- Hack-AI-Thon: Qualified for Offline Round 2\n- FedEx SMART Hackathon at IIT Madras participant\n- Hack-To-Hire participant",
+  "education": "Abarna is pursuing B.Tech in IT at Bannari Amman Institute of Technology (2024-2028) with CGPA - S1: 9.10, S2: 8.17, S3: 8.01, S4: 8.43. She completed school at Aristo Public School (10th: 93.2%, 12th: 90.2%).",
+  "hackathons": "She has participated in major hackathons including Smart India Hackathon (SIH) 2025 (Top 15), Hack-AI-Thon (Round 2 Qualifier), FedEx SMART Hackathon (IIT Madras), and Hack-To-Hire.",
+  "career interests": "Abarna is passionate about Generative AI, Machine Learning, computer vision, system design, and building scalable software engineering solutions.",
 };
 
 const defaultResponse = "I'm Abarna's AI Assistant. I can tell you about her projects, skills, education, or achievements. Try asking 'Who is Abarna?' or 'Show AI projects'.";

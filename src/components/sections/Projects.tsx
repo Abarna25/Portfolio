@@ -14,9 +14,9 @@ const projects = [
     subtitle: "AI-Powered Employability Intelligence Platform",
     description: "An enterprise-grade AI platform that automates portfolio compilation, predicts employability, evaluates ATS compatibility, and delivers personalized career recommendations using explainable AI.",
     features: ["ATS Resume Analyzer", "AI Resume Builder", "Semantic Skill Matching", "Predictive Employability Score", "Recruiter Dashboard"],
-    tech: ["Next.js", "TypeScript", "FastAPI", "Supabase", "PostgreSQL", "ML & NLP"],
+    tech: ["Next.js", "React", "TypeScript", "FastAPI", "Supabase", "PostgreSQL", "Python", "ML", "NLP"],
     github: "https://github.com/Abarna25/EmployIQ",
-    demo: "#",
+    demo: "https://github.com/Abarna25/EmployIQ",
     color: "from-primary/20 to-transparent",
     accent: "text-primary"
   },
@@ -25,33 +25,33 @@ const projects = [
     subtitle: "Intelligent Driver Assistance & Road Safety Platform",
     description: "A real-time AI driver assistance system integrating computer vision and deep learning models with an interactive dashboard for predictive road safety analytics.",
     features: ["Drowsiness Detection", "Distraction Monitoring", "Road Sign Recognition", "Collision Prediction", "Safety Dashboard"],
-    tech: ["Python", "OpenCV", "YOLO", "TensorFlow", "FastAPI", "React"],
+    tech: ["Python", "OpenCV", "YOLO", "TensorFlow", "Flask/FastAPI", "React"],
     github: "https://github.com/Abarna25/NeuroDrive_AI",
-    demo: "#",
+    demo: "https://github.com/Abarna25/NeuroDrive_AI",
     color: "from-secondary/20 to-transparent",
     accent: "text-secondary"
   },
   {
-    title: "MediNexus AI",
-    subtitle: "Smart Hospital Intelligence Platform",
-    description: "An intelligent platform designed to optimize hospital resources and patient care through predictive analytics and AI-driven diagnosis.",
-    features: ["Patient Prioritization", "Bed Optimization", "Disease Prediction", "AI Diagnosis", "Resource Forecasting"],
-    tech: ["Next.js", "Python", "Machine Learning", "Node.js", "MongoDB"],
-    github: "#",
-    demo: "#",
-    color: "from-accent/20 to-transparent",
-    accent: "text-accent"
-  },
-  {
     title: "FleetIQ AI",
-    subtitle: "Fleet Management Platform",
-    description: "A comprehensive solution for managing vehicle fleets, focusing on predictive maintenance, driver analytics, and optimized route planning using AI.",
+    subtitle: "Intelligent Fleet Management Platform",
+    description: "A comprehensive solution for managing vehicle fleets, focusing on predictive maintenance, driver analytics, fuel optimization, and AI-driven route planning.",
     features: ["Predictive Maintenance", "Driver Analytics", "Fuel Optimization", "AI Route Planning", "Fleet Dashboard"],
-    tech: ["React", "Express", "PostgreSQL", "Gemini API", "TailwindCSS"],
-    github: "#",
-    demo: "#",
+    tech: ["React", "TypeScript", "Node.js", "Express.js", "Supabase", "PostgreSQL", "FastAPI", "Python", "ML"],
+    github: "https://github.com/Abarna25/FleetIQ_AI",
+    demo: "https://github.com/Abarna25/FleetIQ_AI",
     color: "from-blue-500/20 to-transparent",
     accent: "text-blue-500"
+  },
+  {
+    title: "Vikshana",
+    subtitle: "AI-Powered Investigation Intelligence Platform",
+    description: "An advanced investigation intelligence platform empowering teams with fast data processing, automated entity correlation, and deep ML analytics.",
+    features: ["Investigation Intelligence", "Case Analytics", "Zoho Catalyst Integration", "QuickML GLM Processing", "ZCQL Query Engine"],
+    tech: ["React", "Node.js", "Express.js", "Zoho Catalyst", "ZCQL", "QuickML GLM"],
+    github: "https://github.com/Abarna25/Vikshana",
+    demo: "https://github.com/Abarna25/Vikshana",
+    color: "from-accent/20 to-transparent",
+    accent: "text-accent"
   }
 ];
 

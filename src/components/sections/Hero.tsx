@@ -11,9 +11,9 @@ import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const roles = [
+  "Full-Stack Developer",
   "AI Application Developer",
-  "Full Stack Software Engineer",
-  "Problem Solver",
+  "Software Engineer",
 ];
 
 gsap.registerPlugin();
@@ -130,7 +130,7 @@ export function Hero() {
             ref={descriptionRef}
             className="max-w-xl text-lg text-muted-foreground mb-10 leading-relaxed font-sans"
           >
-            Building intelligent software that transforms ideas into real-world AI products. Specializing in full-stack development and scalable architectures.
+            Aspiring Software Engineer with hands-on experience in building AI-powered full-stack applications using React, Next.js, Node.js, FastAPI, and Python. Passionate about Generative AI, Machine Learning, and scalable software engineering.
           </p>
 
           <div ref={buttonsRef} className="flex flex-col sm:flex-row items-center gap-4">
