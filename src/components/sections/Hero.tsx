@@ -141,7 +141,7 @@ export function Hero() {
               View My Work <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
             <Link 
-              href="/resume.pdf" 
+              href="/Resume.pdf" 
               target="_blank"
               className={cn(buttonVariants({ size: "lg", variant: "outline" }), "rounded-full px-8 py-6 text-base font-semibold glass hover:bg-white/10 transition-all border-white/10 w-full sm:w-auto")}
             >
