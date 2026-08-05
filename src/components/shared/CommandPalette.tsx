@@ -92,8 +92,8 @@ export function CommandPalette() {
                   <Command.Item onSelect={() => runCommand(() => window.open("https://www.linkedin.com/in/abarna-thiyagarajan25", "_blank"))} className="cmdk-item">
                     <Linkedin className="w-4 h-4 mr-2" /> LinkedIn Profile
                   </Command.Item>
-                  <Command.Item onSelect={() => runCommand(() => window.open("/resume.pdf", "_blank"))} className="cmdk-item">
-                    <FileText className="w-4 h-4 mr-2" /> View Resume
+                  <Command.Item onSelect={() => runCommand(() => window.open("/Abarna_Resume.pdf", "_blank"))} className="cmdk-item">
+                    <FileText className="w-4 h-4 mr-2" /> Abarna Resume
                   </Command.Item>
                 </Command.Group>
               </Command.List>
