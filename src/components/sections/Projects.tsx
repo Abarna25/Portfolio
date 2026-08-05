@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ExternalLink, ArrowRight } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { FaGithub as Github } from "react-icons/fa6";
 import Link from "next/link";
 import { buttonVariants } from "@/components/ui/button";
@@ -123,11 +123,15 @@ function ProjectCard({ project, index }: { project: any, index: number }) {
         </div>
         
         <div className="flex items-center gap-4 pt-4 border-t border-border/50 mt-auto">
-          <Link href={project.github} target="_blank" className={cn(buttonVariants({ variant: "outline", size: "sm" }), "rounded-full glass hover:bg-white/10 transition-colors")}>
-            <Github className="w-4 h-4 mr-2" /> Code
-          </Link>
-          <Link href={`/projects/${project.title.toLowerCase().replace(/\s+/g, '-')}`} className={cn(buttonVariants({ size: "sm" }), "rounded-full ml-auto group/btn")}>
-            Case Study <ArrowRight className="w-4 h-4 ml-1 group-hover/btn:translate-x-1 transition-transform" />
+          <Link 
+            href={project.github} 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            className={cn(buttonVariants({ size: "sm" }), "rounded-full ml-auto group/btn flex items-center gap-2")}
+          >
+            <Github className="w-4 h-4" />
+            <span>Git Repo</span>
+            <ExternalLink className="w-3.5 h-3.5 opacity-70 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
           </Link>
         </div>
       </div>
