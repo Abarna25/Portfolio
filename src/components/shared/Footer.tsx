@@ -50,7 +50,7 @@ export function Footer() {
             </div>
             
             <a 
-              href="/Abarna_Resume.pdf" 
+              href="/resume.pdf" 
               download="Abarna_Thiyagarajan_Resume.pdf"
               className="px-6 py-2.5 rounded-full bg-primary/10 text-primary border border-primary/20 hover:bg-primary hover:text-white transition-all text-sm font-semibold flex items-center gap-2"
             >
