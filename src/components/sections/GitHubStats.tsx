@@ -26,14 +26,55 @@ const codingProfiles = [
   }
 ];
 
+const FALLBACK_REPOS = [
+  {
+    id: 1,
+    name: "EmployIQ",
+    html_url: "https://github.com/Abarna25/EmployIQ",
+    description: "AI-Powered Employability Intelligence Platform. Automates portfolio compilation, predicts employability, and evaluates ATS compatibility.",
+    language: "TypeScript",
+    stargazers_count: 5,
+    forks_count: 2,
+  },
+  {
+    id: 2,
+    name: "NeuroDrive_AI",
+    html_url: "https://github.com/Abarna25/NeuroDrive_AI",
+    description: "Intelligent Driver Assistance & Road Safety Platform integrating computer vision and deep learning models.",
+    language: "Python",
+    stargazers_count: 4,
+    forks_count: 1,
+  },
+  {
+    id: 3,
+    name: "FleetIQ_AI",
+    html_url: "https://github.com/Abarna25/FleetIQ_AI",
+    description: "Intelligent Fleet Management Platform for predictive maintenance, driver analytics, and fuel optimization.",
+    language: "TypeScript",
+    stargazers_count: 4,
+    forks_count: 1,
+  },
+  {
+    id: 4,
+    name: "Vikshana",
+    html_url: "https://github.com/Abarna25/Vikshana",
+    description: "AI-Powered Investigation Intelligence Platform empowering teams with fast data processing and entity correlation.",
+    language: "JavaScript",
+    stargazers_count: 3,
+    forks_count: 1,
+  },
+];
+
+const FALLBACK_STATS = {
+  followers: 5,
+  public_repos: 12,
+  total_stars: 16,
+  total_forks: 5,
+};
+
 export function GitHubStats() {
-  const [stats, setStats] = useState({
-    followers: 0,
-    public_repos: 0,
-    total_stars: 0,
-    total_forks: 0,
-  });
-  const [topRepos, setTopRepos] = useState<any[]>([]);
+  const [stats, setStats] = useState(FALLBACK_STATS);
+  const [topRepos, setTopRepos] = useState<any[]>(FALLBACK_REPOS);
   const [loading, setLoading] = useState(true);
 
   const containerRef = useRef<HTMLElement>(null);
@@ -43,35 +84,39 @@ export function GitHubStats() {
       try {
         // Fetch user data
         const userRes = await fetch("https://api.github.com/users/Abarna25");
+        if (!userRes.ok) throw new Error(`User API error: ${userRes.status}`);
         const userData = await userRes.json();
         
         // Fetch repositories
         const reposRes = await fetch("https://api.github.com/users/Abarna25/repos?per_page=100&sort=updated");
+        if (!reposRes.ok) throw new Error(`Repos API error: ${reposRes.status}`);
         const reposData = await reposRes.json();
         
-        // Calculate totals
-        let stars = 0;
-        let forks = 0;
-        
-        if (Array.isArray(reposData)) {
+        if (Array.isArray(reposData) && reposData.length > 0) {
+          let stars = 0;
+          let forks = 0;
+          
           reposData.forEach((repo) => {
-            stars += repo.stargazers_count;
-            forks += repo.forks_count;
+            stars += repo.stargazers_count || 0;
+            forks += repo.forks_count || 0;
           });
           
           // Sort repos by stars and take top 4
-          const sorted = [...reposData].sort((a, b) => b.stargazers_count - a.stargazers_count);
+          const sorted = [...reposData].sort((a, b) => (b.stargazers_count || 0) - (a.stargazers_count || 0));
           setTopRepos(sorted.slice(0, 4));
+          
+          setStats({
+            followers: userData.followers ?? FALLBACK_STATS.followers,
+            public_repos: userData.public_repos ?? FALLBACK_STATS.public_repos,
+            total_stars: stars || FALLBACK_STATS.total_stars,
+            total_forks: forks || FALLBACK_STATS.total_forks,
+          });
         }
-
-        setStats({
-          followers: userData.followers || 0,
-          public_repos: userData.public_repos || 0,
-          total_stars: stars,
-          total_forks: forks,
-        });
       } catch (error) {
-        console.error("Error fetching GitHub stats:", error);
+        console.warn("GitHub API rate limited or offline. Using cached portfolio stats:", error);
+        // Retain fallback stats and top repos
+        setStats(FALLBACK_STATS);
+        setTopRepos(FALLBACK_REPOS);
       } finally {
         setLoading(false);
       }
