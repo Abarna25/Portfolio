@@ -94,4 +94,4 @@ A modern, high-performance, interactive personal portfolio website built with **
 
 ---
 
-Developed with ❤️ by **Abarna Thiyagarajan**
+Developed by **Abarna Thiyagarajan**
